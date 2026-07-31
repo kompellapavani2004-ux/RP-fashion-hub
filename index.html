@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RP Fashion</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- Header -->
+
+<header>
+
+<div class="logo">
+RP Fashion
+</div>
+
+
+<div class="search-box">
+
+<input type="text" id="searchInput" placeholder="Search clothes...">
+
+<button onclick="searchProducts()">
+Search
+</button>
+
+</div>
+
+
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Men</a>
+<a href="#">Women</a>
+<a href="#">Kids</a>
+<a href="#">Jeans</a>
+
+</nav>
+
+
+
+<div class="icons">
+
+❤️ Wishlist 
+(<span id="wishlistCount">0</span>)
+
+&nbsp;&nbsp;
+
+🛒 Cart
+
+</div>
+
+
+</header>
+
+
+
+
+
+<!-- Banner -->
+
+<section class="slider">
+
+<img src="images/banner1.jpg" id="sliderImage">
+
+</section>
+
+
+
+
+
+
+
+<!-- Categories -->
+
+<section class="categories">
+
+
+<h2>
+Shop By Category
+</h2>
+
+
+<div class="category-container">
+
+
+<div class="category-card">
+
+<h3>Men</h3>
+
+<button>
+Shop Men
+</button>
+
+</div>
+
+
+
+<div class="category-card">
+
+<h3>Women</h3>
+
+<button>
+Shop Women
+</button>
+
+</div>
+
+
+
+<div class="category-card">
+
+<h3>Kids</h3>
+
+<button>
+Shop Kids
+</button>
+
+</div>
+
+
+
+<div class="category-card">
+
+<h3>Jeans</h3>
+
+<button>
+Shop Jeans
+</button>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- Products -->
+
+<section class="products">
+
+
+<h2>
+Trending Products
+</h2>
+
+
+<div class="product-container">
+
+
+
+<div class="product-card">
+
+<img src="images/tshirt.jpg">
+
+<h3>
+Classic T-Shirt
+</h3>
+
+<p class="price">
+$19.99
+</p>
+
+
+<button onclick="addToWishlist('Classic T-Shirt')">
+
+❤️ Wishlist
+
+</button>
+
+
+<button onclick="addToCart('Classic T-Shirt')">
+
+🛒 Add Cart
+
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="product-card">
+
+<img src="images/jeans.jpg">
+
+<h3>
+Blue Denim Jeans
+</h3>
+
+<p class="price">
+$39.99
+</p>
+
+
+<button onclick="addToWishlist('Blue Denim Jeans')">
+
+❤️ Wishlist
+
+</button>
+
+
+<button onclick="addToCart('Blue Denim Jeans')">
+
+🛒 Add Cart
+
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="product-card">
+
+<img src="images/men-kurta.jpg">
+
+<h3>
+Men Kurta
+</h3>
+
+<p class="price">
+$49.99
+</p>
+
+
+<button onclick="addToWishlist('Men Kurta')">
+
+❤️ Wishlist
+
+</button>
+
+
+<button onclick="addToCart('Men Kurta')">
+
+🛒 Add Cart
+
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="product-card">
+
+<img src="images/jacket.jpg">
+
+<h3>
+Winter Jacket
+</h3>
+
+<p class="price">
+$59.99
+</p>
+
+
+<button onclick="addToWishlist('Winter Jacket')">
+
+❤️ Wishlist
+
+</button>
+
+
+<button onclick="addToCart('Winter Jacket')">
+
+🛒 Add Cart
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- Wishlist -->
+
+<section class="wishlist-section">
+
+
+<h2>
+❤️ My Wishlist
+</h2>
+
+
+<div id="wishlistItems">
+
+<p>
+Your wishlist is empty.
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- Cart -->
+
+<section class="cart-section">
+
+
+<h2>
+🛒 Your Cart
+</h2>
+
+
+<div id="cartItems">
+
+<p>
+Your cart is empty.
+</p>
+
+</div>
+
+
+
+<h3 id="cartTotal">
+
+Total Items: 0
+
+</h3>
+
+
+
+<button onclick="clearCart()">
+
+Clear Cart
+
+</button>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- Footer -->
+
+
+<footer>
+
+
+<h3>
+RP Fashion
+</h3>
+
+
+<p>
+© 2026 RP Fashion. All Rights Reserved.
+</p>
+
+
+</footer>
+
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
